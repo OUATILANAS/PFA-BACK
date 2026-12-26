@@ -89,7 +89,7 @@ public class ReclamationController {
 	                // Generate a random image name using UUID
 	                String imageName = UUID.randomUUID().toString() + ".zip";
 	                byte[] bytes = file.getBytes();
-	                Path path = Paths.get("C:\\Users\\Monaim\\Desktop\\24pfa\\black-dashboard-react-master copy\\src\\assets\\img\\" + imageName);
+	                Path path = Paths.get("/Users/ouatilanas/Downloads/reclamation_gestion-main/black-dashboard-react-master/src/assets/img/" + imageName);
 	                Files.write(path, bytes);
 	                return imageName;
 	            } catch (IOException e) {
@@ -113,7 +113,7 @@ public class ReclamationController {
     public ResponseEntity<byte[]> downloadPiece(@PathVariable Long id, @PathVariable String pieceName) {
         try {
             // Path to the directory where pieces are stored
-            Path filePath = Paths.get("C:\\Users\\Monaim\\Desktop\\24pfa\\black-dashboard-react-master copy\\src\\assets\\img\\" + pieceName);
+            Path filePath = Paths.get("/Users/ouatilanas/Downloads/reclamation_gestion-main/black-dashboard-react-master/src/assets/img/" + pieceName);
 
             // Read the file into a byte array
             byte[] fileContent = Files.readAllBytes(filePath);
